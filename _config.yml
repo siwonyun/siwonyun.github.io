@@ -29,6 +29,7 @@ baseurl: ""
 # on the list because Jekyll already skips every entry whose name starts with a
 # dot; `vendor` needs naming precisely because it does not start with one.
 exclude:
+  - README.md
   - vendor
   - serve-site.sh
   - shrink-images.py

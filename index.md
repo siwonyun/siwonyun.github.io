@@ -6,8 +6,6 @@ nav: main
 #     url: /
 #   - title: Notes
 #     url: /notes
-#   - title: Style test
-#     url: /styleguide
 ---
 
 # Siwon Yun (윤시원, 尹時元)
