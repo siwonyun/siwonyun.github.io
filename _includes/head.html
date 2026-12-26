@@ -3,7 +3,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 
-{% seo %}
+{% assign head_title = page.title | default: site.title | markdownify | strip_html | normalize_whitespace | escape_once %}
+<title>{{ head_title }}{% unless page.url == '/' or head_title == site.title %} | {{ site.title }}{% endunless %}</title>
+{% seo title=false %}
 
 <script>
   /* Resolve the theme before first paint so the page never flashes. */
