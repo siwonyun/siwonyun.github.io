@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "BCSC: Probabilistic Computational Neuroscience"
+description: "뇌를 확률 모델로 탐구한 BCSC 스터디"
+lang: ko-KR
 nav: bcsc
 ---
 

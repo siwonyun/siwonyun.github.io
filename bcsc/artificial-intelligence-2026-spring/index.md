@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "BCSC: Artificial Intelligence"
+description: "뇌의 지능을 컴퓨터에 구현하기 위한 노력을 탐구한 BCSC 스터디 (2026 spring)"
+lang: ko-KR
 nav: bcsc
 ---
 
@@ -39,10 +41,10 @@ nav: bcsc
 
 | Week | Contents (Slides)                                                              | Presenter  |
 | :--: | :----------------------------------------------------------------------------- | :--------: |
-|  1   | [Overview & McCulloch-Pitts Neuron](/bcsc/artificial-intelligence/pdf/w1.pdf)  |    윤시원    |
-| 2-1  | [Hopfield Model I](/bcsc/artificial-intelligence/pdf/w2-1.pdf)                 |    황동욱    |
-| 2-2  | [Hopfield Model II](/bcsc/artificial-intelligence/pdf/w2-2.pdf)                |    정서윤    |
-|  3   | [Boltzmann Machines](/bcsc/artificial-intelligence/pdf/w3.pdf)                 |    전수빈    |
-|  4   | [Deep Learning (RBM, DBN)](/bcsc/artificial-intelligence/pdf/w4.pdf)           |    정서윤    |
-|  5   | [Attention is All You Need & Memory](/bcsc/artificial-intelligence/pdf/w5.pdf) |    황동욱    |
-|  6   | [Hopfield Networks is All You Need](/bcsc/artificial-intelligence/pdf/w6.pdf)   |    김은민    |
+|  1   | [Overview & McCulloch-Pitts Neuron](./pdf/w1.pdf)                              |    윤시원    |
+| 2-1  | [Hopfield Model I](./pdf/w2-1.pdf)                                             |    황동욱    |
+| 2-2  | [Hopfield Model II](./pdf/w2-2.pdf)                                            |    정서윤    |
+|  3   | [Boltzmann Machines](./pdf/w3.pdf)                                             |    전수빈    |
+|  4   | [Deep Learning (RBM, DBN)](./pdf/w4.pdf)                                       |    정서윤    |
+|  5   | [Attention is All You Need & Memory](./pdf/w5.pdf)                             |    황동욱    |
+|  6   | [Hopfield Networks is All You Need](./pdf/w6.pdf)                              |    김은민    |

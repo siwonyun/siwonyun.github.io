@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "DIMIGO"
+description: "Siwon Yun at Korea Digital Media High School (DIMIGO)"
 nav: education
 ---
 

@@ -1,7 +1,7 @@
 # siwonyun.github.io
 
-Source of [siwonyun.github.io](https://siwonyun.github.io): CV, education, BCSC notes and photos.
-Built with Jekyll. Pushing to `main` publishes it.
+Source of [siwonyun.github.io](https://siwonyun.github.io), my personal site. Built with Jekyll. Pushing to
+`main` publishes it.
 
 ## Writing
 

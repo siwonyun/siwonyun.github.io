@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "BCSC: 인공신경망에 연상기억 만들기"
+description: "인공지능 모델의 수학적 원리를 학습하고 모델을 구현하는 BCSC 스터디"
+lang: ko-KR
 nav:
 ---
 

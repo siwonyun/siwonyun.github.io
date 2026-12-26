@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "BCSC: Artificial Neural Network"
+lang: ko-KR
 nav:
 ---
 

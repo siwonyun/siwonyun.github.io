@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Coursework"
+description: "Undergraduate coursework of Siwon Yun"
 ---
 
 # Coursework

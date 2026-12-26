@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "BCSC: Artificial Intelligence"
+description: "뇌의 지능을 컴퓨터에 구현하기 위한 노력을 탐구하는 BCSC 스터디"
+lang: ko-KR
 nav: bcsc
 ---
 

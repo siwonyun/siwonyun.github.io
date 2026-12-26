@@ -25,6 +25,15 @@ title: "Siwon Yun"
 description: ""
 url: "https://siwonyun.github.io"
 baseurl: ""
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /image/goorm-share.jpg
+        width: 792
+        height: 415
+        alt: Goorm, a grey and white cat
 # Only what Jekyll would otherwise copy into the build. Dot-directories are not
 # on the list because Jekyll already skips every entry whose name starts with a
 # dot; `vendor` needs naming precisely because it does not start with one.

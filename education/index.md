@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Education"
+description: "Education of Siwon Yun"
 nav: education
 ---
 

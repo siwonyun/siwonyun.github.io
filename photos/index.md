@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Photos"
+description: "Photos from events Siwon Yun has taken part in"
 nav: main
 # Was /experience/ until the CV took over that job; the old address forwards
 # here so links made before the rename still land.

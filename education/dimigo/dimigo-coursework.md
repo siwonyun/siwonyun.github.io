@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "DIMIGO-Coursework"
+description: "High school coursework of Siwon Yun"
 ---
 
 # DIMIGO-Coursework

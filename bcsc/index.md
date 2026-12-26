@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "BCSC"
+description: "Siwon Yun's activities at the Brain and Cognitive Science Community (BCSC)"
 nav: bcsc
 ---
 

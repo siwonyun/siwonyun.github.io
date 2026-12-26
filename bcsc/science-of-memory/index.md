@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "BCSC: Science of Memory"
+description: "인간의 기억을 탐구한 BCSC 스터디"
+lang: ko-KR
 nav: bcsc
 ---
 
