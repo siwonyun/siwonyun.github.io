@@ -153,7 +153,7 @@
    * else on the page uses, and hand-numbering them means renumbering every time
    * a note is inserted in the middle. The visible number is a CSS counter, so it
    * stays right whatever these ids say. The counter runs across redraws so the
-   * editor's preview cannot mint an id twice either.
+   * preview in siwonyun/editor cannot mint an id twice either.
    *
    * The long-hand form (label + input + .sidenote spelled out) still works; this
    * only expands notes that have not been wired up yet.
@@ -204,7 +204,7 @@
     return clone.textContent.trim();
   }
 
-  /* the editor's preview builds the same rail from its own DOM */
+  /* siwonyun/editor builds the same rail from its preview's DOM */
   window.headingText = headingText;
 
   /*
