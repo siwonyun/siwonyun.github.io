@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "B.S."
-description: "Undergraduate studies of Siwon Yun at Incheon National University"
+description: "Undergraduate studies of Siwon Yun"
 nav: education
 ---
 
