@@ -54,8 +54,10 @@ nav: main
 - [Brain and Cognitive Science Community (BCSC)](https://bcscommunity123.wixstudio.com/bcsc) [[page](/bcsc/)]
     - [Mar 2025 – Current]
     - Committee Member [Mar 2026 – Current]
+- [Connectome Lab](https://www.connectomelab.com)
+    - Intern [Jan 2027 – Current]
 - [GAI Lab](https://sites.google.com/view/gailab/)
-    - Intern [Sep 2025 – Current]
+    - Intern [Sep 2025 – Dec 2026]
 - [Quantum Information Science Summer School](https://qschool.info) 2025
     - Quantum Information Research Support Center [11 Jan – 16 Jan 2025]
 - [Counterspell: Seoul](https://counterspell-seoul.vercel.app) [[photos](/photos/#counterspell)]
