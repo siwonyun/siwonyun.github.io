@@ -1,0 +1,2 @@
+*.md linguist-detectable
+assets/css/latex-extras.scss linguist-vendored

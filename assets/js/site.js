@@ -162,7 +162,16 @@
 
   function initSidenotes(root) {
     var scope = root || document;
-    [].forEach.call(scope.querySelectorAll('.sn:not(.sidenote)'), function (note) {
+    [].forEach.call(scope.querySelectorAll('.sn'), function (note) {
+      var before = note.previousElementSibling;
+      if (before && before.matches('input.sidenote-toggle')) return;
+
+      var stray = before && before.lastElementChild;
+      if (stray && stray.matches('input.sidenote-toggle')) {
+        note.before(stray.previousElementSibling, stray);
+        return;
+      }
+
       var id = 'sn-auto-' + (++sidenoteSeq);
 
       var label = document.createElement('label');

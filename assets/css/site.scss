@@ -460,6 +460,10 @@ body {
   display: none;
 }
 
+.markdown-body > .page-toc + * {
+  margin-top: 0 !important;
+}
+
 @media (min-width: 1320px) {
   .latex-page.latex-page {
     position: relative;
