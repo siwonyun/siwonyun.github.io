@@ -25,6 +25,8 @@ title: "Siwon Yun"
 description: ""
 url: "https://siwonyun.github.io"
 baseurl: ""
+webmaster_verifications:
+  google: BWLZEXTZNOKuom8wcSYmUHZxLAoV6ucRbMCLHYpni_M
 defaults:
   - scope:
       path: ""
