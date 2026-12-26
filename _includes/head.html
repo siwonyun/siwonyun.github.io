@@ -6,6 +6,7 @@
 {% assign head_title = page.title | default: site.title | markdownify | strip_html | normalize_whitespace | escape_once %}
 <title>{{ head_title }}{% unless page.url == '/' or head_title == site.title %} | {{ site.title }}{% endunless %}</title>
 {% seo title=false %}
+<meta name="naver-site-verification" content="{{ site.webmaster_verifications.naver }}" />
 
 <script>
   /* Resolve the theme before first paint so the page never flashes. */

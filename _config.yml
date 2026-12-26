@@ -27,6 +27,7 @@ url: "https://siwonyun.github.io"
 baseurl: ""
 webmaster_verifications:
   google: BWLZEXTZNOKuom8wcSYmUHZxLAoV6ucRbMCLHYpni_M
+  naver: 69bb0c3d4186671bb2c3b263a27100e6402253dd
 defaults:
   - scope:
       path: ""
