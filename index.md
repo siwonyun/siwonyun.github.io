@@ -2,6 +2,7 @@
 layout: default
 title: "Siwon Yun (윤시원)"
 description: "Personal website of Siwon Yun (윤시원)"
+nosnippet: true
 nav: main
 #   - title: Home
 #     url: /
