@@ -102,3 +102,10 @@ Visit: [Artificial Intelligence](/bcsc/artificial-intelligence/)
 #### Results
 - [Poster](/bcsc/pdf/eeg-poster.pdf)
 - [Slides](/bcsc/pdf/eeg-slide.pdf)
+
+## 11th (2nd Semester, 2026)
+### Term 1. Artificial Neural Network (Study Leader)
+Visit: [Artificial Neural Network](/bcsc/artificial-intelligence-2026-fall/)
+
+### Term 2. Building an Associative Memory
+Visit: [Building an Associative Memory](/bcsc/building-an-associative-memory/)

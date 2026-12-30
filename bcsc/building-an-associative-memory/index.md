@@ -32,7 +32,7 @@ nav:
     </tr>
     <tr>
       <td style="text-align: center;">모집글</td>
-      <td style="text-align: left;"><a href="https://naver.me/5Ol7KgFr" target="_blank">https://naver.me/5kPfVLGc</a></td>
+      <td style="text-align: left;"><a href="https://naver.me/5Ol7KgFr" target="_blank">https://naver.me/5Ol7KgFr</a></td>
     </tr>
   </tbody>
 </table>
