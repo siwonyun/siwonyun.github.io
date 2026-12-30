@@ -70,3 +70,14 @@ nav: main
 - KAIST Creative and Global Leader Program (창의적 글로벌 리더 프로그램) 2023 Summer [[photos](/photos/#cgl)]
 - Korean Scholars Conference for Youth (KSCY) 2023 [[photos](/photos/#kscy)]
     - Official Ambassadors, Computer Engineering Research Track
+
+<div align="center">
+    <picture>
+        <source srcset="/image/unfold-small-still.webp" media="(prefers-reduced-motion: reduce)">
+        <img class="ink" src="/image/unfold-small.webp" alt="chaotic attractor" width="110" height="110" loading="lazy">
+    </picture>
+    <picture>
+        <source srcset="/image/brush-small-still.webp" media="(prefers-reduced-motion: reduce)">
+        <img class="ink" src="/image/brush-small.webp" alt="chaotic attractor" width="110" height="110" loading="lazy">
+    </picture>
+</div>

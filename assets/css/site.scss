@@ -126,6 +126,12 @@ body {
   }
 }
 
+/* Black ink on a transparent ground: drop Primer's white image background, and invert it in the dark theme. */
+.markdown-body img.ink {
+  background: none;
+  filter: var(--proof-symbol-filter);
+}
+
 /* LaTeX marker order: itemize •, –, ∗ / enumerate 1., a., i.
    The plain keyword stays as a fallback for engines without string markers. */
 .latex-extras.latex-extras {
