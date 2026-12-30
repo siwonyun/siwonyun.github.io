@@ -16,5 +16,5 @@ nav: bcsc
 
 ## Link
 
-- 2026 spring: [[Link]](../artificial-intelligence-2026-spring)
-- 2026 fall ⭐️: [[Link]](../artificial-intelligence-2026-fall/)
+- 2026 spring: [[page](../artificial-intelligence-2026-spring)]
+- 2026 fall ⭐️: [[page](../artificial-intelligence-2026-fall/)]

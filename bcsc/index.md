@@ -13,16 +13,16 @@ nav: bcsc
 
 #### Schedule
 
-| 날짜         | 주제                                                        | 비고 |
-| :---------- | :--------------------------------------------------------- | :-: |
-| 1주차 (5/9)  | MATLAB Onramp                                              |     |
-| 2주차 (5/16) | MATLAB 플롯으로 데이터 탐색                                     |     |
-| 3주차 (5/17) | Plot Beyond the Second Dimension How MATLAB Graphics Work  |     |
-| 4주차 (5/23) | Table                                                      |     |
-| 5주차 (5/24) | Clean and Prepare Data for Analysis                        | 발제 |
-| 6주차 (5/30) | Common Data Analysis Techniques                            |     |
-| 7주차 (6/6)  | 데이터의 서브셋 찾기 및 추출                                      |     |
-| 8주차 (6/27) | Project Session                                            |     |
+| 날짜           | 주제                                                        | 비고 |
+| :------------ | :--------------------------------------------------------- | :-: |
+| 1주차 (9 May)  | MATLAB Onramp                                              |     |
+| 2주차 (16 May) | MATLAB 플롯으로 데이터 탐색                                     |     |
+| 3주차 (17 May) | Plot Beyond the Second Dimension How MATLAB Graphics Work  |     |
+| 4주차 (23 May) | Table                                                      |     |
+| 5주차 (24 May) | Clean and Prepare Data for Analysis                        | 발제 |
+| 6주차 (30 May) | Common Data Analysis Techniques                            |     |
+| 7주차 (6 Jun)  | 데이터의 서브셋 찾기 및 추출                                      |     |
+| 8주차 (27 Jun) | Project Session                                            |     |
 {: .full-width }
 
 #### Materials

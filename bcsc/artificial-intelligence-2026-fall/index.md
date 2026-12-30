@@ -537,4 +537,4 @@ softmax는 물리학의 Boltzmann-Gibbs 분포와 같은 식입니다. 첫 주�
 
 ### 🔗 관련 링크
 
-- Study Webpage: [link](https://siwonyun.github.io/bcsc/artificial-intelligence-2026/)
+- Study Webpage: [[page](https://siwonyun.github.io/bcsc/artificial-intelligence-2026/)]

@@ -8,7 +8,7 @@ nav: education
 # [Korea Digital Media High School (KDMHS, DIMIGO)](https://dimigo.hs.kr)
 
 - Ansan, South Korea
-- 21st Cohort [March 2022 – January 2025]
+- 21st Cohort [Mar 2022 – Jan 2025]
 - Dept. of Web Programming
 
 <figure>

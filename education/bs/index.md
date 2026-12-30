@@ -13,7 +13,6 @@ nav: education
 
 ## School Club
 
-- [Brain and Cognitive Science Community (BCSC)](https://bcscommunity123.wixstudio.com/bcsc)
-    - **Visit**: [BCSC](/bcsc/)
+- [Brain and Cognitive Science Community (BCSC)](https://bcscommunity123.wixstudio.com/bcsc) [[page](/bcsc/)]
 - [Google Developer Groups](https://gdg.community.dev/)
     - [2025]

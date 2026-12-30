@@ -55,16 +55,16 @@ nav: main
 ## Experience
 
 - [Brain and Cognitive Science Community (BCSC)](https://bcscommunity123.wixstudio.com/bcsc) [[page](/bcsc/)]
-    - [Mar 2025 – Current]
-    - Committee Member [Mar 2026 – Current]
+    - [Mar 2025 – Present]
+    - Committee Member [Mar 2026 – Present]
 - [Connectome Lab](https://www.connectomelab.com)
-    - Intern [Jan 2027 – Current]
+    - Intern [Jan 2027 – Present]
 - [GAI Lab](https://sites.google.com/view/gailab/)
     - Intern [Sep 2025 – Dec 2026]
 - [Quantum Information Science Summer School](https://qschool.info) 2025
-    - Quantum Information Research Support Center [11 Jan – 16 Jan 2025]
+    - Quantum Information Research Support Center [11–16 Jan 2025]
 - [Counterspell: Seoul](https://counterspell-seoul.vercel.app) [[photos](/photos/#counterspell)]
-    - Co-organizer, Hack Club [23 Nov – 24 Nov 2024]
+    - Co-organizer, Hack Club [23–24 Nov 2024]
 - [CANSAT COMPETITION KOREA](https://cansat.kaist.ac.kr) 2023{::nomarkdown}<figure class="sn"><img src="./image/cansat.webp" alt="cansat"><figcaption>cansat</figcaption></figure>{:/} [[photos](/photos/#cansat)]
     - First-round qualifier
 - KAIST Creative and Global Leader Program (창의적 글로벌 리더 프로그램) 2023 Summer [[photos](/photos/#cgl)]

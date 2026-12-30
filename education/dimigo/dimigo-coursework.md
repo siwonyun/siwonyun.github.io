@@ -8,7 +8,7 @@ description: "High school coursework of Siwon Yun"
 
 - [Korea Digital Media High School (KDMHS)](https://dimigo.hs.kr)\\
     - Ansan, South Korea
-    - 21st Cohort: March 2022 – January 2025
+    - 21st Cohort: Mar 2022 – Jan 2025
 
 ## 1st Year
 
