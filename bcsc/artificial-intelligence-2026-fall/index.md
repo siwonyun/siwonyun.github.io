@@ -94,12 +94,12 @@ nav:
 
 |  이름  | Week 1  | Week 2  | Week 3  | Week 4  | Week 5  | Week 6  | Week 7  |
 | :---: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 윤시원  |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |
-| 권가민  |    ✔    |    ✔    |   ❌    |    ✔    |    ✔    |    ✔    |    ✔    |
-| 박정욱  |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |
-| 이한나  |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |
-| 정윤호  |   ✅    |   ✅    |   ✅    |   ✅    |    ✔    |   ✅    |   ✅    |
-| 차민경  |   ✅    |    ✔    |         |         |         |         |         |
+|  S.Y.  |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |
+|  G.K.  |    ✔    |    ✔    |   ❌    |    ✔    |    ✔    |    ✔    |    ✔    |
+|  J.P.  |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |
+|  H.L.  |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |   ✅    |
+|  Y.J.  |   ✅    |   ✅    |   ✅    |   ✅    |    ✔    |   ✅    |   ✅    |
+|  M.C.  |   ✅    |    ✔    |         |         |         |         |         |
 
 ✅: 출석,
 ✔: 비대면 출석,
@@ -117,12 +117,11 @@ nav:
 | 15 Nov  |   10,000    |   72,000   |
 | 22 Nov  |   10,000    |   82,000   |
 
-스터디룸 예약은 스터디 장이 진행하며, 스터디 마지막날 환급 금액 반영 후 정산 예정.
+스터디룸 예약은 스터디장이 진행하며, 스터디 마지막 날 환급 금액 반영 후 정산 예정.
 
 #### BCSC 환급 규칙:
 
-- 모든 팀원이 최소 6회의 스터디에 모두 참여함: 1
-인당 7000원
+- 모든 팀원이 최소 6회의 스터디에 모두 참여함: 1인당 7000원
 - 모든 팀원이 최소 6회의 스터디에 모두 참여하지는 못했으나, 스터디 전체로 봤을 때는 대면 1회 포함 총 활동 6회를 충족했을 때: 1인당 5000원
 
 ## Memo
@@ -136,18 +135,18 @@ nav:
     <img src="./image/logic-computer.png" alt="logic" width="45%">
     <img src="./image/optoelectronic-computer.png" alt="optoelectronic" width="45%">
   </div>
-  <figcaption>hardwares</figcaption>
+  <figcaption>hardware</figcaption>
 </figure>
 
-자세한 내용은 모르더라도, 우측 caption을 통해 Hopfield network를 회로로 규현하려는 시도임을 알 수 있습니다. 이 경우 hardware는 오직 neuron만으로 구성되는 것이 자연스러우며, 때문에 이 ‘computer’에는 clock을 전달하는 요소가 포함되지 아니하는 것이 자연스럽습니다.
+자세한 내용은 모르더라도, 우측 caption을 통해 Hopfield network를 회로로 구현하려는 시도임을 알 수 있습니다. 이 경우 hardware는 오직 neuron만으로 구성되는 것이 자연스러우며, 때문에 이 ‘computer’에는 clock을 전달하는 요소가 포함되지 아니하는 것이 자연스럽습니다.
 
-추가로 Computer Sicence(CS)는 Computer에 관한 학문이 아닙니다. ( [MIT OpenCourseWareLecture 1A: Overview and Introduction to Lisp](https://www.youtube.com/watch?v=-J_xL4IGhJA&list=PLE18841CABEA24090) : CS를 computer에 대한 학문이라고 하는 것은 천문학이 망원경에 대한 학문이라고 말하는 것과 같습니다.) 저희 스터디의 목표 (1)은 `뇌의 지능을 컴퓨터에 모방하기 위한 노력을 탐구` 입니다. 여기서 computer를 우리가 실생활서 사용하는 computer로 한정한다면 다양한 공학적 요소는 필연적으로 따를 것입니다.
+추가로 Computer Science(CS)는 Computer에 관한 학문이 아닙니다. ([MIT OpenCourseWare Lecture 1A: Overview and Introduction to Lisp](https://www.youtube.com/watch?v=-J_xL4IGhJA&list=PLE18841CABEA24090) : CS를 computer에 대한 학문이라고 하는 것은 천문학이 망원경에 대한 학문이라고 말하는 것과 같습니다.) 저희 스터디의 목표 (1)은 `뇌의 지능을 컴퓨터에 모방하기 위한 노력을 탐구`입니다. 여기서 computer를 우리가 실생활서 사용하는 computer로 한정한다면 다양한 공학적 요소는 필연적으로 따를 것입니다.
 
 > An `associative memory model` using the `Hebb rule` for all possible pairs $$ij$$, with binary units and `asynchronous updating`, is usually called a **Hopfield model**.
-> The term is also applied to various generalizations discussed in the next chapter. Although most of the ingredients of the model were known ezurlier, Hopfield’s influential paper [Hopfield, 1982] brought them together, introduced an energy function,and emphasized the idea of stored memories as dynamical attractors.
+> The term is also applied to various generalizations discussed in the next chapter. Although most of the ingredients of the model were known earlier, Hopfield’s influential paper [Hopfield, 1982] brought them together, introduced an energy function, and emphasized the idea of stored memories as dynamical attractors.
 
 > The term `energy function` comes from a physical analogy to magnetic systems that we will discuss in the next section. But the concept is of much wider
-> applicability; in many fields there is a state function that always decreases during dynamical evolution, or that must be minimized to find a stable or optimum state. In some fields the convention is reversed; the function increases or must be maximized. The most general name, from the theory of dynamic2d systems, is `Lyapunov function` [Cohen and Grossberg, 1983]. Other terms are `Hamiltonian` in statistical mechanics, `cost function` or `objective function` in optimization theory, and `fitness function` in evolutionary biology.
+> applicability; in many fields there is a state function that always decreases during dynamical evolution, or that must be minimized to find a stable or optimum state. In some fields the convention is reversed; the function increases or must be maximized. The most general name, from the theory of dynamical systems, is `Lyapunov function` [Cohen and Grossberg, 1983]. Other terms are `Hamiltonian` in statistical mechanics, `cost function` or `objective function` in optimization theory, and `fitness function` in evolutionary biology.
 
 - 목적 여부
 - local minimum vs. global minimum
@@ -177,13 +176,13 @@ $$\Longrightarrow$$ softmax?
 
 ### Week 4
 
-$$E$$는 relative entropy(또는 흔히 KL divergence, [[wikipedia]](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence) 참고: information theory서 거리(엄밀히는 거리가 아닌 분포의 차이) 역할을 하는 굉장히 중요한 요소입니다)로 다음과 같이 정의 됩니다:
+$$E$$는 relative entropy(또는 흔히 KL divergence, [[wikipedia]](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence) 참고: information theory서 거리(엄밀히는 거리가 아닌 분포의 차이) 역할을 하는 굉장히 중요한 요소입니다)로 다음과 같이 정의됩니다:
 
 $$
 E=\sum_\alpha {R_\alpha \log{\frac{R_\alpha}{P_\alpha}}}
 $$
 
-desired probabilities $$R_\alpha$$와 model의 결과값 $$P_\alpha$$에 대하여 $E$는 최소화해야 하는 값입니다. 즉, $$R_\alpha$$와 $$P_\alpha$$의 차이를 최소화해야 합니다.
+desired probabilities $$R_\alpha$$와 model의 결과값 $$P_\alpha$$에 대하여 $$E$$는 최소화해야 하는 값입니다. 즉, $$R_\alpha$$와 $$P_\alpha$$의 차이를 최소화해야 합니다.
 
 이는 Boltzmann machine서 공학자가 model에 만든 **목적**입니다(현대 ML의 objective function의 역할과 동치입니다). 이 목적을 위해 우리는 gradient descent를 사용합니다.
 
@@ -213,7 +212,7 @@ vanishing gradient 문제 해결 → 공학적 요소
 "출력이 틀렸다. 어떤 뉴런/층/가중치 때문인가?"
 → 결과를 보고 각 요소의 기여를 분리해야 함
 
-- 둘 다: "여러 원인 → 하나의 결과" 에서
+- 둘 다: "여러 원인 → 하나의 결과"에서
 각 원인의 책임을 나누는 문제
 
 #### Practice: Backpropagation & Automatic Differentiation
@@ -274,18 +273,18 @@ output: loss $$L\in\mathbb{R}$$ ← scalar
 소개합니다: **세계의 구조를 내재화하면서도, 경험하지 아니한 맥락서도 작동하는(즉, 경험한 맥락에 종속되지 아니하는) 내부 모델을 갖는 것**
 
 1. ⭐️ 이 정의는 ‘내재화한다’와 ‘경험하지 아니한 맥락서도 작동한다’의 기준과 측도를 제공하지 아니합니다. ⭐️
-2. 기존 제가 생명체를 ‘세상과 동기화하면서도 자기 자신을 유지하는 존재’라고 정의한 것과 동일한 맥락입니다.
-3. 이 정의는 우리 스터디서 학습한 바와 연관지을 수 있습니다. BM서는 다음과 같은 수식이 등장하였습니다:
+2. 기존에 제가 생명체를 ‘세상과 동기화하면서도 자기 자신을 유지하는 존재’라고 정의한 것과 동일한 맥락입니다.
+3. 이 정의는 우리 스터디서 학습한 바와 연관 지을 수 있습니다. BM서는 다음과 같은 수식이 등장하였습니다:
 
 $$
 \Delta w=\eta\left[ \overline{\langle S_iS_j\rangle}_{\text{clamped}}-\langle S_iS_j\rangle_{\text{free}} \right]
 $$
 
-- **생명**:  동기화 v.s. 자기 유지
-- **이해**:  외부 모델링 v.s. 맥락 독립성
-- **BM**:   $$\overline{\langle S_iS_j \rangle}_{\text{clamped}}$$ v.s. $$\langle S_iS_j\rangle_{\text{free}}$$
-- **Sleep-Wake model**: wake v.s. sleep
-- **FEP**: accuracy v.s. complexity (trade-off)
+- **생명**:  동기화 vs. 자기 유지
+- **이해**:  외부 모델링 vs. 맥락 독립성
+- **BM**:   $$\overline{\langle S_iS_j \rangle}_{\text{clamped}}$$ vs. $$\langle S_iS_j\rangle_{\text{free}}$$
+- **Sleep-Wake model**: wake vs. sleep
+- **FEP**: accuracy vs. complexity (trade-off)
 
 ## Discussion
 
@@ -294,13 +293,13 @@ $$
 - 💬 "에너지를 최소화한다"는 구조, 다른 곳에도 있을까?
 
 - 💬 "기억한다"는 것은 무엇인가?
-  > Hopfield은 기억을 "에너지 최솟값에 수렴하는 것"으로 정의한다. 그런데 우리는 기억을 떠올릴 때마다 그 기억이 조금씩 변한다. Hopfield의 기억은 변하지 않는다. 그러면 "변하지 않는 기억"은 정말로 기억인가? 기억의 본질은 "고정된 것을 인출하는 것"인가, 아니면 "매번 다시 만드는 것"인가?
+  > Hopfield는 기억을 "에너지 최솟값에 수렴하는 것"으로 정의한다. 그런데 우리는 기억을 떠올릴 때마다 그 기억이 조금씩 변한다. Hopfield의 기억은 변하지 않는다. 그러면 "변하지 않는 기억"은 정말로 기억인가? 기억의 본질은 "고정된 것을 인출하는 것"인가, 아니면 "매번 다시 만드는 것"인가?
 
 - 💬 우리는 "잊는다." 이 모델은 잊지 못한다.
   > Hopfield network에서 저장된 패턴은 weight에 영구적으로 새겨진다. 망각이 없다. 그런데 인간에게 망각은 결함이 아니라 기능일 수 있다 — 불필요한 정보를 버려야 중요한 것에 집중할 수 있으니까. 망각 없는 기억 시스템이 정말로 지능적인가?
 
 - 💬 왜 자석과 뇌가 같은 수학인가?
-  > Ising model은 자석이고 Hopfield은 뇌의 기억이다. 완전히 다른 시스템인데 같은 에너지 함수를 쓴다. 이것은 우연인가, 필연인가? "이진 상태의 상호작용 시스템"이면 어쩔 수 없이 같은 수학이 나오는 것인가? 수학이 같으면 "같은 현상"인가? 물이 흐르는 것도 전기가 흐르는 것도 같은 미분방정식을 따르는데, 그렇다고 물 = 전기인가?
+  > Ising model은 자석이고 Hopfield는 뇌의 기억이다. 완전히 다른 시스템인데 같은 에너지 함수를 쓴다. 이것은 우연인가, 필연인가? "이진 상태의 상호작용 시스템"이면 어쩔 수 없이 같은 수학이 나오는 것인가? 수학이 같으면 "같은 현상"인가? 물이 흐르는 것도 전기가 흐르는 것도 같은 미분방정식을 따르는데, 그렇다고 물 = 전기인가?
 
 - 💬 Spurious state: "있지도 않은 기억"은 버그인가?
   > 저장한 적 없는 패턴이 안정 상태로 나타나는 것은 모델의 결함처럼 보인다. 하지만 인간의 뇌에서도 "있지도 않은 기억"이 생긴다 (false memory). 그리고 우리는 가끔 두 가지 경험을 혼합해서 완전히 새로운 아이디어를 만들어낸다. Spurious state가 "창의성"의 수학적 모델일 수 있는가?
@@ -326,7 +325,7 @@ $$
   > Hebb rule은 한 뉴런이 어떤 이웃은 흥분시키고 어떤 이웃은 억제하는 weight를 만든다. 그런데 회로로 만들면 저항값은 양수뿐이라, 억제 연결을 구현하기가 어렵다. 뇌도 비슷한 제약을 갖는다. 대체로 한 뉴런은 흥분성이거나 억제성, 둘 중 하나다(Dale's principle). 뇌는 음수 weight를 어떻게 구현하는가? 억제성 interneuron이라는 우회로는 모델에 무엇을 더하고, 무엇을 바꾸는가?
 
 - 💬 기억은 점인가, 궤적인가
-  > 대칭 weight는 고정점만 만든다. 에너지가 계속 내려가니 결국 멈출 수밖에 없다. 3.5는 비대칭 항 $$w_{ij} \propto \sum_\mu \xi_i^{\mu+1}\xi_j^\mu$$를 더해 패턴이 $$\xi^1 \to \xi^2 \to \xi^3$$으로 흘러가게 하고, 각 패턴이 자리잡을 때까지 시간 지연을 둔다. 노래를 떠올릴 때 한 음이 다음 음을 불러오듯, 우리는 순서를 통째로 기억한다. 기억의 기본 단위는 하나의 상태(점)인가, 상태들의 흐름(궤적)인가? 둘 중 하나가 다른 하나의 특수한 경우인가?
+  > 대칭 weight는 고정점만 만든다. 에너지가 계속 내려가니 결국 멈출 수밖에 없다. 3.5는 비대칭 항 $$w_{ij} \propto \sum_\mu \xi_i^{\mu+1}\xi_j^\mu$$를 더해 패턴이 $$\xi^1 \to \xi^2 \to \xi^3$$으로 흘러가게 하고, 각 패턴이 자리 잡을 때까지 시간 지연을 둔다. 노래를 떠올릴 때 한 음이 다음 음을 불러오듯, 우리는 순서를 통째로 기억한다. 기억의 기본 단위는 하나의 상태(점)인가, 상태들의 흐름(궤적)인가? 둘 중 하나가 다른 하나의 특수한 경우인가?
 
 ### Week 4
 
@@ -520,7 +519,7 @@ softmax는 물리학의 Boltzmann-Gibbs 분포와 같은 식입니다. 첫 주�
 네트워크의 상태마다 하나의 값을 주는 함수로, 동역학이 진행될수록 항상 감소합니다. 연결이 대칭이면 존재가 보장되며, 저장된 기억은 이 함수의 최솟값에 해당합니다.
 
 2) Hebb Rule과 Boltzmann 학습 규칙:
-"Neurons that fire together, wire together"는 Hebb rule은 Boltzmann machine에서 데이터에 고정된 상태의 상관에서 자유롭게 도는 상태의 상관을 빼는 형태로 다시 등장합니다.
+"Neurons that fire together, wire together"라는 Hebb rule은 Boltzmann machine에서 데이터에 고정된 상태의 상관에서 자유롭게 도는 상태의 상관을 빼는 형태로 다시 등장합니다.
 
 3) Boltzmann 분포와 softmax:
 에너지가 낮은 상태일수록 확률이 지수적으로 높아지는 분포입니다. 딥러닝의 softmax와 같은 식이며, Hopfield network와 attention을 잇는 수학적 연결 고리입니다.
