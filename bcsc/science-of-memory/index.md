@@ -7,27 +7,34 @@ nav: bcsc
 ---
 
 # BCSC: Science of Memory
+
 6 Jul – 24 Aug 2025
 
 ## Introduction
-인간은 기억을 통해 과거를 떠올리고 미래를 예측한다. 
+
+인간은 기억을 통해 과거를 떠올리고 미래를 예측한다.
 아리스토텔레스의 *De memoria*에서 시작된 기억 연구는 Ebbinghaus와 William James의 실험 심리학, 환자 H.M. 사례, 현대 뇌영상 연구로 이어지며 발전해왔다.
 기억 메커니즘에 대한 이해는 치매, 외상성 뇌손상 같은 임상 연구뿐 아니라 학습 증진, 인공지능 모델 개발에도 핵심적이다.
 
 ## Materials
+
 - [*Learning and Memory*](https://www.amazon.com/Learning-Memory-Comprehensive-John-Byrne/dp/0128051590) — John H. Byrne (Editor)
 - [*Cognitive Neuroscience of Memories*](https://www.cambridge.org/highereducation/books/cognitive-neuroscience-of-memory/AA38931B2B73824324F10E3BBC7DB911#overview) — Scott D. Slotnick
 - Papers
 
 ## Results
+
 ### Cognitive Neuroscience of Memories
+
 - [Combined Version](/bcsc/science-of-memory/pdf/note.pdf)
 
 ### Memory Systems in AI
+
 - [Slides](/bcsc/science-of-memory/pdf/ai-slides.pdf)
 - [Appendix](/bcsc/science-of-memory/pdf/ai-appendix.pdf)
 
 ### Final Presentation
+
 - [Slides](/bcsc/science-of-memory/pdf/final-slides.pdf)
 - [Poster](https://cafe.naver.com/bcscommunity/982)
 - [Webpage](https://steep-chill-904.notion.site/Science-of-Memory-Full-Version-259732784a5f80a3bc61c601c71eb01c?source=copy_link)

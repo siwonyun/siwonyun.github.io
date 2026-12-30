@@ -7,23 +7,29 @@ nav: bcsc
 ---
 
 # BCSC: Probabilistic Computational Neuroscience
+
 20 Dec 2025 – 7 Mar 2026
 
 ## Results
+
 - [Midterm Slides](/bcsc/probabilistic-computational-neuroscience/pdf/BCSC-9th-PCN-%EC%A4%91%EA%B0%84%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf)
 - [Final Slides](/bcsc/probabilistic-computational-neuroscience/pdf/BCSC-9th-PCN-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf)
 - [Poster](/bcsc/probabilistic-computational-neuroscience/pdf/BCSC-9th-PCN-%ED%8F%AC%EC%8A%A4%ED%84%B0.pdf)
 
 ## Team 1
+
 ### Introduction
+
 Free Energy Principle (FEP)은 뇌가 예측하지 못한 값, 즉 *surprise*를 최소화하는 방향으로 작동한다고 주장한다.
 Active Inference는 Free Energy Principle에 기반하여 수식을 해석하고, 이 수식에서 창발되는 뇌의 추론 및 의사결정 과정을 모델링하는 학문이다.
 본 스터디 1조는 Thomas Parr의 책을 읽고 토의하며 Active Inference에 대하여 탐구하였다.
 
 ### Materials
+
 - [*Active Inference: The Free Energy Principle in Mind*](https://direct.mit.edu/books/oa-monograph/5299/Active-InferenceThe-Free-Energy-Principle-in-Mind) — Thomas Parr, Giovanni Pezzulo, and Karl J. Friston
 
 ### Report
+
 - [Combined Version](/bcsc/probabilistic-computational-neuroscience/pdf/AI_report/Active_Inference_%ED%86%B5%ED%95%A9%EB%B3%B8.pdf)
 
 ### Schedule
@@ -45,11 +51,14 @@ Active Inference는 Free Energy Principle에 기반하여 수식을 해석하고
 {: .full-width }
 
 ## Team 2
+
 ### Introduction
+
 확률적 뇌 신경과학은 실제 관찰한 바를 확률 model로 나타내며 이로부터 새로운 지식을 얻는 것을 목표한다.
 때문에 실제 현상을 확률 model로 변환하는 과정은 필수적인데, 본 스터디 2조는 다양한 예제에 기반하여 확률 modeling하는 방법에 대하여 탐구하였다.
 
 ### Materials
+
 - [*Bayesian Models of Perception and Action: An Introduction*](https://mitpress.mit.edu/9780262047593/bayesian-models-of-perception-and-action/) — Wei Ji Ma, Konrad Paul Kording, and Daniel Goldreich
 
 ### Schedule
@@ -73,4 +82,3 @@ Active Inference는 Free Energy Principle에 기반하여 수식을 해석하고
 |     | 11. Search                                     |                                                 [임수빈](/bcsc/probabilistic-computational-neuroscience/pdf/BM_ch10_11_%EC%9E%84%EC%88%98%EB%B9%88.pdf)                                                 |
 |     | 12. Inference in a Changing World              |                                                 [김민선](/bcsc/probabilistic-computational-neuroscience/pdf/BM_ch12_13_%EA%B9%80%EB%AF%BC%EC%84%A0.pdf)                                                 |
 |     | 13. Combining Inference with Utility           |                                                 [김민선](/bcsc/probabilistic-computational-neuroscience/pdf/BM_ch12_13_%EA%B9%80%EB%AF%BC%EC%84%A0.pdf)                                                 |
-

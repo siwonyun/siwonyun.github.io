@@ -11,6 +11,7 @@ nav: main
 ---
 
 # Siwon Yun (윤시원, 尹時元)
+>
 > $$-\log \Pr(x)$$​
 
 <div align="center">
@@ -20,14 +21,14 @@ nav: main
     </figure>
 </div>
 
-
 ## Contact
+
 **Email**: siwonyunkr[at]gmail[dot]com\\
 **GitHub**: [siwonyun](https://github.com/siwonyun/)\\
 **LinkedIn**: [i-love-you](https://www.linkedin.com/in/i-love-you/)
 
-
 ## Pages
+
 - [CV](/cv/) ([PDF](/cv/siwon-yun-cv.pdf))
 - [Education](/education/)
     - [Incheon National University](/education/bs/)
@@ -35,8 +36,8 @@ nav: main
 - [BCSC](/bcsc/), Brain and Cognitive Science Community
 - [Photos](/photos/)
 
-
 ## Selected Honors & Awards
+
 - [Regeneron International Science and Engineering Fair (ISEF)](https://www.societyforscience.org/isef/) 2024{::nomarkdown}<figure class="sn"><img src="./image/isef.webp" alt="isef"><figcaption>ISEF</figcaption></figure>{:/} [[photos](/photos/#isef)]
     - Los Angeles, CA
     - Finalist, Society for Science [May 2024]
@@ -52,6 +53,7 @@ nav: main
     - Bronze Medal, Ministry of Education [2022]
 
 ## Experience
+
 - [Brain and Cognitive Science Community (BCSC)](https://bcscommunity123.wixstudio.com/bcsc) [[page](/bcsc/)]
     - [Mar 2025 – Current]
     - Committee Member [Mar 2026 – Current]

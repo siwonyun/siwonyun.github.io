@@ -1,0 +1,19 @@
+{
+  "globs": ["**/*.md"],
+  "gitignore": true,
+  "config": {
+    "default": true,
+    "heading-increment": false,
+    "ul-indent": { "indent": 4 },
+    "line-length": false,
+    "no-duplicate-heading": { "siblings_only": true },
+    "single-title": false,
+    "no-trailing-punctuation": false,
+    "no-blanks-blockquote": false,
+    "no-inline-html": false,
+    "table-pipe-style": false,
+    "table-column-count": false,
+    "descriptive-link-text": false,
+    "table-column-style": false
+  }
+}

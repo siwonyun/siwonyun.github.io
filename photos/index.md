@@ -27,7 +27,6 @@ redirect_from: /experience/
     </figure>
 </div>
 
-
 ## KAIST Creative and Global Leader Program (창의적 글로벌 리더 프로그램) 2023 Summer {#cgl}
 
 <div align="center">
@@ -38,7 +37,6 @@ redirect_from: /experience/
         <figcaption>creative and global leader program</figcaption>
     </figure>
 </div>
-
 
 ## [Counterspell: Seoul](https://counterspell-seoul.vercel.app) {#counterspell}
 

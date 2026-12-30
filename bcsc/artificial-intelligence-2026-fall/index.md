@@ -37,8 +37,8 @@ nav:
   </tbody>
 </table>
 
-
 ## Introduction
+
 1. Part I: 뇌의 지능을 컴퓨터에 구현하기 위한 노력을 탐구하고
 2. Part II: 뇌를 모방한 신경망을 컴퓨터서 학습하기 위한 공학적 요소를 탐구합니다.
 3. Part III: 최종적으로 (1)과 (2)의 bridge가 있는지 탐구합니다.
@@ -46,30 +46,35 @@ nav:
 본 스터디는 Term 2 활동 [BCSC: 인공신경망에 연상기억 만들기](/bcsc/building-an-associative-memory/)로 이어집니다.
 
 ## Materials
+
 ### Main Materials
+
 **Part I:**
 {: .no-indent}
+
 - Week 1–4: [*Introduction to the Theory of Neural Computation*](https://www.taylorfrancis.com/books/mono/10.1201/9780429499661/introduction-theory-neural-computation-john-hertz) — Hertz, Krogh, and Palmer
 - Week 4: [Boltzmann Machines as Generalized Hopfield Networks: A Review of Recent Results and Outlooks](https://www.mdpi.com/1099-4300/23/1/34) — Chiara Marullo and Elena Agliari
 - Week 5: [A Fast Learning Algorithm for Deep Belief Nets](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf) — Geoffrey E. Hinton, Simon Osindero, and Yee-Whye Teh
 
 **Part II:**
 {: .no-indent}
+
 - Week 5: Deep Learning — Yann LeCun, Yoshua Bengio, and Geoffrey Hinton
 - Week 6: [Attention is All You Need](https://arxiv.org/pdf/1706.03762) — Ashish Vaswani et al.
 
 **Part III:**
 {: .no-indent}
+
 - Week 7: [Hopfield Networks is All You Need](https://arxiv.org/pdf/2008.02217) — Hubert Ramsauer et al.
 
 ### Additional Materials
+
 - Week 2: <https://www.youtube.com/watch?v=ozyNz5-2Ek0>
 - Week 4: <https://www.youtube.com/watch?v=tk9FTdKOL5Q>
 - Week 5: <https://colah.github.io/posts/2014-03-NN-Manifolds-Topology/>
 - Week 6: <https://jalammar.github.io/illustrated-transformer/>
 - Week 7: [Dense Associative Memory for Pattern Recognition](https://arxiv.org/pdf/1606.01164) — Dmitry Krotov and John J. Hopfield
 - Week 7: <https://ml-jku.github.io/hopfield-layers/>
-
 
 ## Schedule
 
@@ -100,7 +105,6 @@ nav:
 ✔: 비대면 출석,
 ❌: 무단결석
 
-
 ## Book
 
 |  Date   | Amount (₩)  | Total (₩)  |
@@ -116,15 +120,17 @@ nav:
 스터디룸 예약은 스터디 장이 진행하며, 스터디 마지막날 환급 금액 반영 후 정산 예정.
 
 #### BCSC 환급 규칙:
+
 - 모든 팀원이 최소 6회의 스터디에 모두 참여함: 1
 인당 7000원
 - 모든 팀원이 최소 6회의 스터디에 모두 참여하지는 못했으나, 스터디 전체로 봤을 때는 대면 1회 포함 총 활동 6회를 충족했을 때: 1인당 5000원
 
-
 ## Memo
 
 ### Week 2
+
 #### Hardware
+
 <figure>
   <div style="display: flex; justify-content: center; gap: 20px;">
     <img src="./image/logic-computer.png" alt="logic" width="45%">
@@ -147,13 +153,16 @@ nav:
 - local minimum vs. global minimum
 
 ### Week 3
+
 #### 4R
+>
 > 임신이 되는 순간 결정되어버리는 당신의 게놈과는 달리, 당신의 커넥톰은 평생에 걸쳐 변화한다. 신경과학자들은 이미 이 변화의 기본 종류들을 알아냈다. 뉴런들은 그들 간의 연결의 세기를 강화하거나 약화시키는 방식으로 그 연결을 조정, 즉 '가중치를 변경<sup>Reweight</sup>'한다. 또 뉴런들은 시냅스를 새로 만들거나 제거함으로써 재연결<sup>Reconnect</sup>되며, 가지가 자라거나 축소됨으로써 재배선<sup>Rewire</sup>된다. 심지어는 재생<sup>Regeneration</sup>을 통해 기존의 뉴런은 제거되고 완전히 새로운 뉴런들이 생겨나기도 한다.
 > 우리는 부모의 이혼이나 외국에서 보낸 멋진 시간과 같은 인생의 순간들이 어떻게 당신의 커넥톰을 변화시키는지 정확히 알지는 못한다. 그러나 네 가지 R(재가중<sup>Reweighting</sup>, 재연결<sup>Reconnection</sup>, 재배선<sup>Rewiring</sup>, 재생성<sup>Regeneration</sup>)이 경험의 영향을 받는다는 것을 보여주는 훌륭한 증거들이 존재한다. 동시에 네 가지 R은 또한 유전자의 안내도 받는다. 실제로 정신은 유전자의 영향을 받는데, 뇌가 스스로를 배선하는 시기인 유아기와 유년기 동안에 특히 그렇다.[^1]
 
 [^1]: 승현준, *커넥톰, 뇌의 지도*, 2012
 
 #### Energy
+
 에너지가 낮다 $$\rightarrow$$ 확률적으로 오래 두었을 때 그 상태에 머무는 시간이 길다 = 확률이 높다 = surprise가 낮다
 
 surprise: $$-\log \Pr(x)$$
@@ -167,6 +176,7 @@ $$Z = \sum_{S \,\in\, \{\pm1\}^N}\exp\!\left(\frac{\beta}{2N}\sum_{\mu=1}^{p}\Bi
 $$\Longrightarrow$$ softmax?
 
 ### Week 4
+
 $$E$$는 relative entropy(또는 흔히 KL divergence, [[wikipedia]](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence) 참고: information theory서 거리(엄밀히는 거리가 아닌 분포의 차이) 역할을 하는 굉장히 중요한 요소입니다)로 다음과 같이 정의 됩니다:
 
 $$
@@ -188,7 +198,9 @@ BM의 주요 요소:
 - simulated annealing 도입
 
 ### Week 5
+
 #### ReLU
+>
 > In past decades, neural nets used smoother non-linearities, such as $$\tanh(z)$$ or $$1/(1+\exp(-z))$$, but the ReLU typically learns much faster in networks with many layers, allowing training of a deep supervised network without unsupervised pre-training.
 
 vanishing gradient 문제 해결 → 공학적 요소
@@ -248,9 +260,10 @@ output: loss $$L\in\mathbb{R}$$ ← scalar
   <figcaption>박치기 공룡과 ai</figcaption>
 </figure>
 
-
 ### Week 6
+
 이전 기수와 본 기수는 스터디 진행에 있어 다른 특징이 드러납니다:
+
 - **10<sup>th</sup>**: 보다 토론 위주의 스터디
 - **11<sup>th</sup>**: 보다 내용 위주의 스터디
 
@@ -274,77 +287,80 @@ $$
 - **Sleep-Wake model**: wake v.s. sleep
 - **FEP**: accuracy v.s. complexity (trade-off)
 
-
 ## Discussion
 
 ### Week 2
+
 - 💬 "에너지를 최소화한다"는 구조, 다른 곳에도 있을까?
 
 - 💬 "기억한다"는 것은 무엇인가?
-> Hopfield은 기억을 "에너지 최솟값에 수렴하는 것"으로 정의한다. 그런데 우리는 기억을 떠올릴 때마다 그 기억이 조금씩 변한다. Hopfield의 기억은 변하지 않는다. 그러면 "변하지 않는 기억"은 정말로 기억인가? 기억의 본질은 "고정된 것을 인출하는 것"인가, 아니면 "매번 다시 만드는 것"인가?
+  > Hopfield은 기억을 "에너지 최솟값에 수렴하는 것"으로 정의한다. 그런데 우리는 기억을 떠올릴 때마다 그 기억이 조금씩 변한다. Hopfield의 기억은 변하지 않는다. 그러면 "변하지 않는 기억"은 정말로 기억인가? 기억의 본질은 "고정된 것을 인출하는 것"인가, 아니면 "매번 다시 만드는 것"인가?
 
 - 💬 우리는 "잊는다." 이 모델은 잊지 못한다.
-> Hopfield network에서 저장된 패턴은 weight에 영구적으로 새겨진다. 망각이 없다. 그런데 인간에게 망각은 결함이 아니라 기능일 수 있다 — 불필요한 정보를 버려야 중요한 것에 집중할 수 있으니까. 망각 없는 기억 시스템이 정말로 지능적인가?
+  > Hopfield network에서 저장된 패턴은 weight에 영구적으로 새겨진다. 망각이 없다. 그런데 인간에게 망각은 결함이 아니라 기능일 수 있다 — 불필요한 정보를 버려야 중요한 것에 집중할 수 있으니까. 망각 없는 기억 시스템이 정말로 지능적인가?
 
 - 💬 왜 자석과 뇌가 같은 수학인가?
-> Ising model은 자석이고 Hopfield은 뇌의 기억이다. 완전히 다른 시스템인데 같은 에너지 함수를 쓴다. 이것은 우연인가, 필연인가? "이진 상태의 상호작용 시스템"이면 어쩔 수 없이 같은 수학이 나오는 것인가? 수학이 같으면 "같은 현상"인가? 물이 흐르는 것도 전기가 흐르는 것도 같은 미분방정식을 따르는데, 그렇다고 물 = 전기인가?
+  > Ising model은 자석이고 Hopfield은 뇌의 기억이다. 완전히 다른 시스템인데 같은 에너지 함수를 쓴다. 이것은 우연인가, 필연인가? "이진 상태의 상호작용 시스템"이면 어쩔 수 없이 같은 수학이 나오는 것인가? 수학이 같으면 "같은 현상"인가? 물이 흐르는 것도 전기가 흐르는 것도 같은 미분방정식을 따르는데, 그렇다고 물 = 전기인가?
 
 - 💬 Spurious state: "있지도 않은 기억"은 버그인가?
-> 저장한 적 없는 패턴이 안정 상태로 나타나는 것은 모델의 결함처럼 보인다. 하지만 인간의 뇌에서도 "있지도 않은 기억"이 생긴다 (false memory). 그리고 우리는 가끔 두 가지 경험을 혼합해서 완전히 새로운 아이디어를 만들어낸다. Spurious state가 "창의성"의 수학적 모델일 수 있는가?
+  > 저장한 적 없는 패턴이 안정 상태로 나타나는 것은 모델의 결함처럼 보인다. 하지만 인간의 뇌에서도 "있지도 않은 기억"이 생긴다 (false memory). 그리고 우리는 가끔 두 가지 경험을 혼합해서 완전히 새로운 아이디어를 만들어낸다. Spurious state가 "창의성"의 수학적 모델일 수 있는가?
 
 ### Week 3
+
 - 💬 업데이트 순서는 계산의 일부인가?
-> 2주차 메모에서 hardware Hopfield에는 clock이 없는 것이 자연스럽다고 했다. 3장은 모든 뉴런을 동시에 갱신하면(synchronous) 고정점은 그대로인데, 두 상태를 번갈아 오가는 2-cycle이 새로 생긴다고 한다. 같은 weight, 같은 규칙인데 "언제 갱신하는가"만으로 결과가 달라진다. 뇌에는 전역 clock이 없지만, 뇌파(oscillation)로 뉴런 집단이 박자를 맞추기도 한다. 타이밍은 계산을 담는 그릇(구현)인가, 계산의 내용 자체인가?
+  > 2주차 메모에서 hardware Hopfield에는 clock이 없는 것이 자연스럽다고 했다. 3장은 모든 뉴런을 동시에 갱신하면(synchronous) 고정점은 그대로인데, 두 상태를 번갈아 오가는 2-cycle이 새로 생긴다고 한다. 같은 weight, 같은 규칙인데 "언제 갱신하는가"만으로 결과가 달라진다. 뇌에는 전역 clock이 없지만, 뇌파(oscillation)로 뉴런 집단이 박자를 맞추기도 한다. 타이밍은 계산을 담는 그릇(구현)인가, 계산의 내용 자체인가?
 
 - 💬 무작위로 잘린 연결 vs 경험이 자른 연결
-> HKP의 dilution은 시냅스를 무작위로 지운다. 반면 커넥톰의 4R(재가중, 재연결, 재배선, 재생성)은 경험에 따라 연결을 바꾼다. Hebb rule이 표현하는 것은 이 중 재가중뿐이다. 적게 연결될수록 시냅스당 효율이 높다면, 발달 과정에서 일어나는 대규모 가지치기(synaptic pruning)도 같은 논리로 설명되는가? 무작위 손상에 버티는 것(robustness)과 경험에 따라 골라 자르는 것은 같은 원리인가, 다른 원리인가?
+  > HKP의 dilution은 시냅스를 무작위로 지운다. 반면 커넥톰의 4R(재가중, 재연결, 재배선, 재생성)은 경험에 따라 연결을 바꾼다. Hebb rule이 표현하는 것은 이 중 재가중뿐이다. 적게 연결될수록 시냅스당 효율이 높다면, 발달 과정에서 일어나는 대규모 가지치기(synaptic pruning)도 같은 논리로 설명되는가? 무작위 손상에 버티는 것(robustness)과 경험에 따라 골라 자르는 것은 같은 원리인가, 다른 원리인가?
 
 - 💬 연결이 모두 바뀌어도 기억은 남는가
-> 커넥톰에서 시냅스는 무작위로 생겨나고, 무작위로도 사라지며, 그 위에 경험에 따른 선택적 제거가 더해진다. HKP의 dilution은 이 중 "무작위 제거" 한 성분만 떼어낸 모델이라고 볼 수 있다. 연결이 무작위로 끊겨도 패턴은 여전히 인출된다. 그렇다면 시간이 충분히 흘러 원래 기억을 담았던 시냅스가 거의 모두 교체된 뒤에도 기억은 남을 수 있는가? 남는다면, 기억은 시냅스에 저장되는 것인가, 아니면 "인출하고 다시 새기는" 과정 속에서 유지되는 것인가? 무작위 제거는 기억을 갉아먹는 잡음인가, 아니면 선택이 작동하기 위해 필요한 재료인가?
+  > 커넥톰에서 시냅스는 무작위로 생겨나고, 무작위로도 사라지며, 그 위에 경험에 따른 선택적 제거가 더해진다. HKP의 dilution은 이 중 "무작위 제거" 한 성분만 떼어낸 모델이라고 볼 수 있다. 연결이 무작위로 끊겨도 패턴은 여전히 인출된다. 그렇다면 시간이 충분히 흘러 원래 기억을 담았던 시냅스가 거의 모두 교체된 뒤에도 기억은 남을 수 있는가? 남는다면, 기억은 시냅스에 저장되는 것인가, 아니면 "인출하고 다시 새기는" 과정 속에서 유지되는 것인가? 무작위 제거는 기억을 갉아먹는 잡음인가, 아니면 선택이 작동하기 위해 필요한 재료인가?
 
 - 💬 왜 뇌는 소수의 뉴런만 켜는가
-> 기본 Hopfield 모델은 각 패턴에서 뉴런의 절반이 켜져 있다고 가정한다. 하지만 실제 뇌에서는 한 순간에 소수의 뉴런만 발화한다(sparse coding). 3.2는 패턴들이 서로 닮았거나(correlated) 켜진 비율이 한쪽으로 치우친(biased) 경우를 다룬다. 이때 Hebb rule을 그대로 쓰면 crosstalk가 커져 기억이 섞이지만, rule을 고치면 희소한 패턴은 오히려 더 많이 저장된다. 뇌가 희소하게 코딩하는 이유는 대사 에너지를 아끼기 위해서인가, 저장 용량을 늘리기 위해서인가, 아니면 기억끼리 덜 닮게 만들기 위해서인가?
+  > 기본 Hopfield 모델은 각 패턴에서 뉴런의 절반이 켜져 있다고 가정한다. 하지만 실제 뇌에서는 한 순간에 소수의 뉴런만 발화한다(sparse coding). 3.2는 패턴들이 서로 닮았거나(correlated) 켜진 비율이 한쪽으로 치우친(biased) 경우를 다룬다. 이때 Hebb rule을 그대로 쓰면 crosstalk가 커져 기억이 섞이지만, rule을 고치면 희소한 패턴은 오히려 더 많이 저장된다. 뇌가 희소하게 코딩하는 이유는 대사 에너지를 아끼기 위해서인가, 저장 용량을 늘리기 위해서인가, 아니면 기억끼리 덜 닮게 만들기 위해서인가?
 
 - 💬 spike인가, firing rate인가
-> 3.3에서 뉴런을 이진값에서 연속값으로 바꾸어도 같은 고정점을 얻는다. 결정론적 연속 뉴런의 출력 함수와 확률적 이진 뉴런의 평균 $$\langle S \rangle = \tanh(\beta h)$$는 같은 식이다. "잡음 섞인 이진 뉴런 여럿"과 "매끄러운 연속 뉴런 하나"를 바깥에서 구분할 수 없다면, 뉴런의 출력이 spike(이진)인지 firing rate(연속)인지는 계산의 관점에서 중요한 차이인가? 중요하다면, 그 차이는 어디서 드러나는가?
+  > 3.3에서 뉴런을 이진값에서 연속값으로 바꾸어도 같은 고정점을 얻는다. 결정론적 연속 뉴런의 출력 함수와 확률적 이진 뉴런의 평균 $$\langle S \rangle = \tanh(\beta h)$$는 같은 식이다. "잡음 섞인 이진 뉴런 여럿"과 "매끄러운 연속 뉴런 하나"를 바깥에서 구분할 수 없다면, 뉴런의 출력이 spike(이진)인지 firing rate(연속)인지는 계산의 관점에서 중요한 차이인가? 중요하다면, 그 차이는 어디서 드러나는가?
 
 - 💬 음수 weight는 어디에 있는가
-> Hebb rule은 한 뉴런이 어떤 이웃은 흥분시키고 어떤 이웃은 억제하는 weight를 만든다. 그런데 회로로 만들면 저항값은 양수뿐이라, 억제 연결을 구현하기가 어렵다. 뇌도 비슷한 제약을 갖는다. 대체로 한 뉴런은 흥분성이거나 억제성, 둘 중 하나다(Dale's principle). 뇌는 음수 weight를 어떻게 구현하는가? 억제성 interneuron이라는 우회로는 모델에 무엇을 더하고, 무엇을 바꾸는가?
+  > Hebb rule은 한 뉴런이 어떤 이웃은 흥분시키고 어떤 이웃은 억제하는 weight를 만든다. 그런데 회로로 만들면 저항값은 양수뿐이라, 억제 연결을 구현하기가 어렵다. 뇌도 비슷한 제약을 갖는다. 대체로 한 뉴런은 흥분성이거나 억제성, 둘 중 하나다(Dale's principle). 뇌는 음수 weight를 어떻게 구현하는가? 억제성 interneuron이라는 우회로는 모델에 무엇을 더하고, 무엇을 바꾸는가?
 
 - 💬 기억은 점인가, 궤적인가
-> 대칭 weight는 고정점만 만든다. 에너지가 계속 내려가니 결국 멈출 수밖에 없다. 3.5는 비대칭 항 $$w_{ij} \propto \sum_\mu \xi_i^{\mu+1}\xi_j^\mu$$를 더해 패턴이 $$\xi^1 \to \xi^2 \to \xi^3$$으로 흘러가게 하고, 각 패턴이 자리잡을 때까지 시간 지연을 둔다. 노래를 떠올릴 때 한 음이 다음 음을 불러오듯, 우리는 순서를 통째로 기억한다. 기억의 기본 단위는 하나의 상태(점)인가, 상태들의 흐름(궤적)인가? 둘 중 하나가 다른 하나의 특수한 경우인가?
+  > 대칭 weight는 고정점만 만든다. 에너지가 계속 내려가니 결국 멈출 수밖에 없다. 3.5는 비대칭 항 $$w_{ij} \propto \sum_\mu \xi_i^{\mu+1}\xi_j^\mu$$를 더해 패턴이 $$\xi^1 \to \xi^2 \to \xi^3$$으로 흘러가게 하고, 각 패턴이 자리잡을 때까지 시간 지연을 둔다. 노래를 떠올릴 때 한 음이 다음 음을 불러오듯, 우리는 순서를 통째로 기억한다. 기억의 기본 단위는 하나의 상태(점)인가, 상태들의 흐름(궤적)인가? 둘 중 하나가 다른 하나의 특수한 경우인가?
 
 ### Week 4
+
 - 💬 Hebb은 가정인가, 결과인가
-> Hopfield에서 Hebb rule은 생물학적 동기로 가져온 가정이었다. Boltzmann machine에서는 KL divergence를 줄이는 gradient를 계산했더니 $$\Delta w_{ij} = \eta\beta\left[\overline{\langle S_iS_j\rangle}_{\text{clamped}} - \langle S_iS_j\rangle_{\text{free}}\right]$$라는 Hebb 꼴이 저절로 나왔다. 에너지가 쌍별 상호작용 $$-\frac12\sum w_{ij}S_iS_j$$이면, 확률분포를 맞추는 학습은 필연적으로 "같이 켜지는 정도"를 보게 된다. 그렇다면 뇌가 Hebb 꼴의 가소성을 쓰는 것은 진화의 우연인가, 쌍별 상호작용을 하는 시스템이 분포를 배우려면 피할 수 없는 귀결인가? 순수 Hebb과 달리 BM 규칙은 꿈의 상관이 현실의 상관과 같아지면 멈춘다. 이 "멈춤"은 Hebb에 무엇을 더한 것인가?
+  > Hopfield에서 Hebb rule은 생물학적 동기로 가져온 가정이었다. Boltzmann machine에서는 KL divergence를 줄이는 gradient를 계산했더니 $$\Delta w_{ij} = \eta\beta\left[\overline{\langle S_iS_j\rangle}_{\text{clamped}} - \langle S_iS_j\rangle_{\text{free}}\right]$$라는 Hebb 꼴이 저절로 나왔다. 에너지가 쌍별 상호작용 $$-\frac12\sum w_{ij}S_iS_j$$이면, 확률분포를 맞추는 학습은 필연적으로 "같이 켜지는 정도"를 보게 된다. 그렇다면 뇌가 Hebb 꼴의 가소성을 쓰는 것은 진화의 우연인가, 쌍별 상호작용을 하는 시스템이 분포를 배우려면 피할 수 없는 귀결인가? 순수 Hebb과 달리 BM 규칙은 꿈의 상관이 현실의 상관과 같아지면 멈춘다. 이 "멈춤"은 Hebb에 무엇을 더한 것인가?
 
 - 💬 낮에 배우고 밤에 지우면, 학습 규칙이 성립하는가
-> HKP는 앞 항을 Hebb, 뒤 항을 Hebbian unlearning이라 부른다. 입력에 묶인 상태를 각성, 자유롭게 도는 상태를 꿈이라 읽으면 그럴듯하다. 그런데 BM은 weight를 한 번 갱신할 때마다 두 평균을 모두 새로 구한다. 뇌는 하루 종일 앞 항만 쌓고 밤에 뒤 항을 몰아서 처리한다. 두 항이 이렇게 큰 시간 차를 두고 계산되어도 같은 학습이 되는가? 안 된다면 뇌는 무엇을 잃고, 무엇으로 보완하는가?
+  > HKP는 앞 항을 Hebb, 뒤 항을 Hebbian unlearning이라 부른다. 입력에 묶인 상태를 각성, 자유롭게 도는 상태를 꿈이라 읽으면 그럴듯하다. 그런데 BM은 weight를 한 번 갱신할 때마다 두 평균을 모두 새로 구한다. 뇌는 하루 종일 앞 항만 쌓고 밤에 뒤 항을 몰아서 처리한다. 두 항이 이렇게 큰 시간 차를 두고 계산되어도 같은 학습이 되는가? 안 된다면 뇌는 무엇을 잃고, 무엇으로 보완하는가?
 
 - 💬 지금 보는 것이 현실인지 꿈인지, 뉴런은 어떻게 아는가
-> HKP는 뒤 항이 없거나, hidden unit에게 지금 입력이 묶여 있는지를 알려 줄 다른 방법이 없으면, 네트워크가 외부 신호뿐 아니라 스스로 만든 요동까지 학습해서 "자기 환상에 빠진다(absorbed in its own fantasies)"고 쓴다. 학습 규칙이 작동하려면 "지금은 clamped 상태다"라는 전역 신호가 필요하다. 뇌에서 이 신호는 무엇일 수 있는가? REM 수면에서는 아세틸콜린은 깨어 있을 때만큼 높지만 노르에피네프린과 세로토닌은 거의 꺼진다. 이처럼 넓게 퍼지는 느린 신경조절물질이 그 신호 역할을 하는가? 신호가 고장 나면, 즉 깨어 있는데 free 상태처럼 학습하면 무슨 일이 생기는가?
+  > HKP는 뒤 항이 없거나, hidden unit에게 지금 입력이 묶여 있는지를 알려 줄 다른 방법이 없으면, 네트워크가 외부 신호뿐 아니라 스스로 만든 요동까지 학습해서 "자기 환상에 빠진다(absorbed in its own fantasies)"고 쓴다. 학습 규칙이 작동하려면 "지금은 clamped 상태다"라는 전역 신호가 필요하다. 뇌에서 이 신호는 무엇일 수 있는가? REM 수면에서는 아세틸콜린은 깨어 있을 때만큼 높지만 노르에피네프린과 세로토닌은 거의 꺼진다. 이처럼 넓게 퍼지는 느린 신경조절물질이 그 신호 역할을 하는가? 신호가 고장 나면, 즉 깨어 있는데 free 상태처럼 학습하면 무슨 일이 생기는가?
 
 - 💬 붙잡아야 하는 기억, 돌아다녀야 하는 꿈
-> 인출이 성공하려면 상태가 단서가 정해 준 골짜기에 갇혀야 한다. 즉 에르고딕성이 깨져야 한다. 반대로 학습의 뒤 항 $$\langle S_iS_j\rangle_{\text{free}}$$는 전체 분포에 대한 평균이라, 모든 골짜기를 올바른 비율로 돌아다녀야 정확하다. 같은 네트워크, 같은 동역학인데 깨어 있을 때는 갇혀야 하고 꿈에서는 갇히면 안 된다. HKP가 simulated annealing을 쓰는 이유가 이것이다. 기억을 잘 붙잡는 네트워크일수록 꿈에서 골고루 돌아다니기 어렵다면, 뇌는 이 두 요구를 어떻게 함께 만족하는가? 수면이 갇혀 있던 골짜기에서 빠져나오게 하는 "온도 올리기" 역할을 하는가?
+  > 인출이 성공하려면 상태가 단서가 정해 준 골짜기에 갇혀야 한다. 즉 에르고딕성이 깨져야 한다. 반대로 학습의 뒤 항 $$\langle S_iS_j\rangle_{\text{free}}$$는 전체 분포에 대한 평균이라, 모든 골짜기를 올바른 비율로 돌아다녀야 정확하다. 같은 네트워크, 같은 동역학인데 깨어 있을 때는 갇혀야 하고 꿈에서는 갇히면 안 된다. HKP가 simulated annealing을 쓰는 이유가 이것이다. 기억을 잘 붙잡는 네트워크일수록 꿈에서 골고루 돌아다니기 어렵다면, 뇌는 이 두 요구를 어떻게 함께 만족하는가? 수면이 갇혀 있던 골짜기에서 빠져나오게 하는 "온도 올리기" 역할을 하는가?
 
 - 💬 꿈은 어떤 상태를 골라서 지우는가
-> BM의 뒤 항은 상태를 열적 가중치 $$e^{-\beta H}/Z$$에 따라 고른다. Hopfield, Feinstein, Palmer(1983)는 무작위 상태에서 $$T=0$$으로 굴러 도착한 곳을 지우는데, HKP 170쪽은 이 경우 상태들이 흡인 영역의 크기에 비례해 가중된다고 지적한다. 덜 엄밀하지만 훨씬 빠르고, 용량도 크게 늘어난다. 한쪽은 "확률이 높은 상태"를, 다른 쪽은 "자주 빠지는 상태"를 지운다. 둘은 언제 같고 언제 다른가? 실제 꿈의 내용(최근 일, 감정적인 일)은 어느 쪽 가중치에 더 가까운가?
+  > BM의 뒤 항은 상태를 열적 가중치 $$e^{-\beta H}/Z$$에 따라 고른다. Hopfield, Feinstein, Palmer(1983)는 무작위 상태에서 $$T=0$$으로 굴러 도착한 곳을 지우는데, HKP 170쪽은 이 경우 상태들이 흡인 영역의 크기에 비례해 가중된다고 지적한다. 덜 엄밀하지만 훨씬 빠르고, 용량도 크게 늘어난다. 한쪽은 "확률이 높은 상태"를, 다른 쪽은 "자주 빠지는 상태"를 지운다. 둘은 언제 같고 언제 다른가? 실제 꿈의 내용(최근 일, 감정적인 일)은 어느 쪽 가중치에 더 가까운가?
 
 - 💬 꿈을 꾸지 않고도 잘 수 있는가
-> Dreaming 모델은 수면을 표본추출 없이 결합 행렬의 연산 $$J(t) = \frac1N\,\xi^T\frac{1+t}{1+tC}\,\xi$$으로 쓴다. 분모가 mixture를 지우고, 분자 $$1+t$$가 진짜 기억을 강화한다. Hopfield 등(1983)의 unlearning은 과하게 하면 진짜 기억까지 지우는데, 이 모델은 강화 항으로 이를 막는다. 꿈이라는 "경험", 즉 상태를 하나씩 샘플링하는 과정 없이 시냅스 연산만으로 같은 일을 할 수 있다면, 꿈은 수면의 본질인가 부산물인가? 뇌가 지우기(REM)와 굳히기(서파 수면)를 번갈아 하는 것은 이 두 항에 대응하는가?
+  > Dreaming 모델은 수면을 표본추출 없이 결합 행렬의 연산 $$J(t) = \frac1N\,\xi^T\frac{1+t}{1+tC}\,\xi$$으로 쓴다. 분모가 mixture를 지우고, 분자 $$1+t$$가 진짜 기억을 강화한다. Hopfield 등(1983)의 unlearning은 과하게 하면 진짜 기억까지 지우는데, 이 모델은 강화 항으로 이를 막는다. 꿈이라는 "경험", 즉 상태를 하나씩 샘플링하는 과정 없이 시냅스 연산만으로 같은 일을 할 수 있다면, 꿈은 수면의 본질인가 부산물인가? 뇌가 지우기(REM)와 굳히기(서파 수면)를 번갈아 하는 것은 이 두 항에 대응하는가?
 
 - 💬 잠은 국소 규칙으로 비국소 규칙을 계산하는 방법인가
-> 3주차의 pseudo-inverse rule은 모든 패턴의 정보($$Q^{-1}$$)가 필요해서 생물학적으로 해석할 수 없었다(HKP 52쪽). 그런데 끝까지 자면($$t \to \infty$$) Dreaming 커널은 정확히 이 pseudo-inverse가 된다. Fachechi 등(2018)의 수면 갱신 $$J \leftarrow J + \varepsilon(J - J^2)$$에서 $$(J^2)_{ij} = \sum_k J_{ik}J_{kj}$$는 $$i \to k \to j$$로 두 번 전파된 활동의 상관이다. 네트워크가 스스로 돌면서 이 값을 만들어 낼 수 있다는 뜻이다. 그렇다면 잠은 시냅스 하나가 볼 수 없는 전체 정보를, 활동의 전파로 대신 모아 오는 과정인가?
+  > 3주차의 pseudo-inverse rule은 모든 패턴의 정보($$Q^{-1}$$)가 필요해서 생물학적으로 해석할 수 없었다(HKP 52쪽). 그런데 끝까지 자면($$t \to \infty$$) Dreaming 커널은 정확히 이 pseudo-inverse가 된다. Fachechi 등(2018)의 수면 갱신 $$J \leftarrow J + \varepsilon(J - J^2)$$에서 $$(J^2)_{ij} = \sum_k J_{ik}J_{kj}$$는 $$i \to k \to j$$로 두 번 전파된 활동의 상관이다. 네트워크가 스스로 돌면서 이 값을 만들어 낼 수 있다는 뜻이다. 그렇다면 잠은 시냅스 하나가 볼 수 없는 전체 정보를, 활동의 전파로 대신 모아 오는 과정인가?
 
 - 💬 RBM은 패턴을 기억하는가, 공간을 기억하는가
-> binary visible과 Gaussian hidden을 가진 RBM(HRBM)에서 hidden을 적분하면, visible의 분포는 결합 $$J = \frac1N WW^T$$를 가진 Hopfield의 Gibbs 분포와 정확히 같아진다. 그래서 학습된 weight를 "저장된 패턴", hidden의 수를 "패턴의 수"라고 부른다. 그런데 Gaussian hidden은 회전 대칭이라 $$W$$ 대신 $$WO$$($$O$$는 임의의 직교행렬)를 써도 분포가 똑같다. 학습이 정하는 것은 개별 패턴이 아니라 패턴들이 펼치는 공간뿐이다. 그렇다면 RBM이 "기억을 저장한다"고 할 때 저장되는 것은 무엇인가? 뇌에서 찾는 기억의 흔적(engram)은 개별 패턴이어야 하는가, 공간이어야 하는가? 그리고 hidden이 binary인 보통 RBM에서는 이 등가성이 왜 깨지는가?
+  > binary visible과 Gaussian hidden을 가진 RBM(HRBM)에서 hidden을 적분하면, visible의 분포는 결합 $$J = \frac1N WW^T$$를 가진 Hopfield의 Gibbs 분포와 정확히 같아진다. 그래서 학습된 weight를 "저장된 패턴", hidden의 수를 "패턴의 수"라고 부른다. 그런데 Gaussian hidden은 회전 대칭이라 $$W$$ 대신 $$WO$$($$O$$는 임의의 직교행렬)를 써도 분포가 똑같다. 학습이 정하는 것은 개별 패턴이 아니라 패턴들이 펼치는 공간뿐이다. 그렇다면 RBM이 "기억을 저장한다"고 할 때 저장되는 것은 무엇인가? 뇌에서 찾는 기억의 흔적(engram)은 개별 패턴이어야 하는가, 공간이어야 하는가? 그리고 hidden이 binary인 보통 RBM에서는 이 등가성이 왜 깨지는가?
 
 - 💬 한 그림의 학습이 다른 그림의 구조가 된다
-> Hopfield 그림에서 잠은 $$J$$를 고치는 일이다. 그런데 Marullo와 Agliari는 Dreaming 모델을 visible, hidden에 층 하나를 더한 삼분 구조의 Boltzmann machine으로 옮긴다. 한 그림에서 "weight 수정"인 것이 다른 그림에서는 "층 추가"가 된다. 학습과 구조 변화는 서로 다른 일인가, 같은 일을 다르게 표현한 것인가?
+  > Hopfield 그림에서 잠은 $$J$$를 고치는 일이다. 그런데 Marullo와 Agliari는 Dreaming 모델을 visible, hidden에 층 하나를 더한 삼분 구조의 Boltzmann machine으로 옮긴다. 한 그림에서 "weight 수정"인 것이 다른 그림에서는 "층 추가"가 된다. 학습과 구조 변화는 서로 다른 일인가, 같은 일을 다르게 표현한 것인가?
 
 ## Report
 
 ### 00. Intro
+
 "기억한다는 것은, 무엇일까? 그리고 인공적인 기억을 만들 수 있을까?"
 
 우리는 매일 무언가를 떠올리고, 잊고, 가끔은 있지도 않았던 일을 기억해 내기도 합니다. 그리고 지금 우리가 쓰는 ChatGPT, Claude 또는 Gemini 같은 AI는 이 기억과 전혀 상관없는 공학의 산물처럼 보입니다.
@@ -367,7 +383,7 @@ $$
 뇌를 컴퓨터에 구현하려면, 먼저 뉴런 하나를 계산할 수 있는 단위로 단순화해야 한다고 생각했습니다.
 
 3. 탐구 내용
-입력의 가중합이 문턱값을 넘으면 발화하는 McCulloch-Pitts 뉴런을 공부하고, 이 단순한 단위만으로 AND, OR, NOT 같은 논리 연산을 만들 수 있음을 확인했습니다. 
+입력의 가중합이 문턱값을 넘으면 발화하는 McCulloch-Pitts 뉴런을 공부하고, 이 단순한 단위만으로 AND, OR, NOT 같은 논리 연산을 만들 수 있음을 확인했습니다.
 
 4. 핵심 인사이트
 지능의 복잡함은 뉴런 하나의 복잡함이 아니라, 단순한 뉴런들이 어떻게 연결되는가에서 나온다는 관점이 이후 모든 모델의 출발점이 되었습니다.
@@ -498,25 +514,27 @@ softmax는 물리학의 Boltzmann-Gibbs 분포와 같은 식입니다. 첫 주�
 5. 핵심 요약
 "공학자가 성능을 위해 만든 attention과, 물리학자가 기억을 위해 만든 Hopfield network는 같은 수학이었다."
 
-
 ### 02. 핵심 지식 Top 3
 
-1) Energy Function (에너지 함수): 
+1) Energy Function (에너지 함수):
 네트워크의 상태마다 하나의 값을 주는 함수로, 동역학이 진행될수록 항상 감소합니다. 연결이 대칭이면 존재가 보장되며, 저장된 기억은 이 함수의 최솟값에 해당합니다.
 
-2) Hebb Rule과 Boltzmann 학습 규칙: 
+2) Hebb Rule과 Boltzmann 학습 규칙:
 "Neurons that fire together, wire together"는 Hebb rule은 Boltzmann machine에서 데이터에 고정된 상태의 상관에서 자유롭게 도는 상태의 상관을 빼는 형태로 다시 등장합니다.
 
-3) Boltzmann 분포와 softmax: 
+3) Boltzmann 분포와 softmax:
 에너지가 낮은 상태일수록 확률이 지수적으로 높아지는 분포입니다. 딥러닝의 softmax와 같은 식이며, Hopfield network와 attention을 잇는 수학적 연결 고리입니다.
 
 ### 03. 스터디 현장 기록
+
 [본 page서는 생략함]
 
 ### 04. 마치며
+
 7주차의 스터디를 진행하며 1982년의 Hopfield network부터 오늘날의 Transformer까지 신경망의 계보를 따라가며, 뇌를 흉내 내려던 시도와 성능을 좇은 공학이 결국 같은 수학에서 다시 만난다는 것을 확인할 수 있었습니다.
 
 특히 매주 교재를 읽는 데서 그치지 아니하고, "기억이란 무엇인가", "꿈은 왜 꾸는가", "이해한다는 것은 무엇인가" 같은 질문을 함께 토론하며 수식 뒤에 있는 의미를 고민해 볼 수 있었습니다.
 
 ### 🔗 관련 링크
- - Study Webpage: [link](https://siwonyun.github.io/bcsc/artificial-intelligence-2026/)
+
+- Study Webpage: [link](https://siwonyun.github.io/bcsc/artificial-intelligence-2026/)

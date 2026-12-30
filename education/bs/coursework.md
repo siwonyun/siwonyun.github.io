@@ -37,7 +37,9 @@ description: "Undergraduate coursework of Siwon Yun"
 </table>
 
 ## Freshman
+
 ### 1st Semester
+>
 > 20 credits
 
 - 이산수학<sup>Discrete Mathematics</sup>
@@ -50,12 +52,14 @@ description: "Undergraduate coursework of Siwon Yun"
 - 미생물학입문<sup>Introduction to Microbiology</sup>
 
 ### Summer
+>
 > 6 credits
 
 - 세계공연예술산택<sup>World Performing Arts Walk</sup>
 - 4차산업혁명기술과자동차이야기<sup>Technology of the 4th Industrial Revolution and Car Story</sup>
 
 ### 2nd Semester
+>
 > 24 credits
 
 - 수치해석<sup>Numerical Analysis</sup>
@@ -69,7 +73,9 @@ description: "Undergraduate coursework of Siwon Yun"
 - 대학수학(2)<sup>Calculus(2)</sup>
 
 ## Sophomore
+
 ### 1st Semester
+>
 > 24 credits
 
 - 일반생물학실험(1)<sup>General Biology Laboratory(1)</sup>
@@ -84,6 +90,7 @@ description: "Undergraduate coursework of Siwon Yun"
 - 대학영어회화1<sup>College English Conversation1</sup>
 
 ### Summer
+>
 > 9 credits
 
 - 모두의인공지능<sup>Artificial Intelligence for All</sup>
@@ -91,6 +98,7 @@ description: "Undergraduate coursework of Siwon Yun"
 - 과학기술과인간의대화<sup>Conversation between Scientific Technology and Human</sup>
 
 ### 2nd Semester
+>
 > 24 credits
 
 - 대학영어회화2<sup>College English Conversation2</sup>
@@ -104,6 +112,7 @@ description: "Undergraduate coursework of Siwon Yun"
 - 게임프로그래밍<sup>Game Programming</sup>
 
 ### Winter
+>
 > 5 credits
 
 - 예술과친구하기<sup>Being A Friend With Art</sup>
