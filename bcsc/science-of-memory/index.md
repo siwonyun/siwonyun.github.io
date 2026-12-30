@@ -19,12 +19,12 @@ nav: bcsc
 ## Materials
 
 - [*Learning and Memory*](https://www.amazon.com/Learning-Memory-Comprehensive-John-Byrne/dp/0128051590) — John H. Byrne (Editor)
-- [*Cognitive Neuroscience of Memories*](https://www.cambridge.org/highereducation/books/cognitive-neuroscience-of-memory/AA38931B2B73824324F10E3BBC7DB911#overview) — Scott D. Slotnick
+- [*Cognitive Neuroscience of Memory*](https://www.cambridge.org/highereducation/books/cognitive-neuroscience-of-memory/AA38931B2B73824324F10E3BBC7DB911#overview) — Scott D. Slotnick
 - Papers
 
 ## Results
 
-### Cognitive Neuroscience of Memories
+### Cognitive Neuroscience of Memory
 
 - [Combined Version](/bcsc/science-of-memory/pdf/note.pdf)
 
@@ -47,7 +47,7 @@ nav: bcsc
 |     |                                       | 1.02 A Typology of Memory Terms                                                          | 윤시원  |
 |     |                                       | 1.03 Retrieval From Memory                                                               | 김태현  |
 |     |                                       | 1.15 Memory for Space, Time, and Episodes                                                | 정유경  |
-|  2  | *Cognitive Neuroscience of Memories*  | 1. [Types of Memory and Brain Regions of Interest](/bcsc/science-of-memory/pdf/ch1.pdf)  | 윤시원  |
+|  2  | *Cognitive Neuroscience of Memory*    | 1. [Types of Memory and Brain Regions of Interest](/bcsc/science-of-memory/pdf/ch1.pdf)  | 윤시원  |
 |     |                                       | 2. The Tools of Cognitive Neuroscience                                                   | 정유경  |
 |  3  |                                       | 3. [Brain Regions Associated with Long-Term Memory](/bcsc/science-of-memory/pdf/ch3.pdf) | 윤시원  |
 |     |                                       | 4. [Brain Timing Associated with Long-Term Memory](/bcsc/science-of-memory/pdf/ch4.pdf)  |  공동  |

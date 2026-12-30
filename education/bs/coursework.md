@@ -9,7 +9,7 @@ description: "Undergraduate coursework of Siwon Yun"
 <table><thead>
   <tr>
     <td colspan="3">Freshman</td>
-    <td colspan="3">Sophomore</td>
+    <td colspan="4">Sophomore</td>
     <td>Total Credits</td>
   </tr></thead>
 <tbody>
@@ -31,7 +31,7 @@ description: "Undergraduate coursework of Siwon Yun"
     <td>9</td>
     <td>24</td>
     <td>5</td>
-    <td class="border-left-thin">107</td>
+    <td class="border-left-thin">112</td>
   </tr>
 </tbody>
 </table>
@@ -55,7 +55,7 @@ description: "Undergraduate coursework of Siwon Yun"
 >
 > 6 credits
 
-- 세계공연예술산택<sup>World Performing Arts Walk</sup>
+- 세계공연예술산책<sup>World Performing Arts Walk</sup>
 - 4차산업혁명기술과자동차이야기<sup>Technology of the 4th Industrial Revolution and Car Story</sup>
 
 ### 2nd Semester
