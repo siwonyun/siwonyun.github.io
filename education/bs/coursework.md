@@ -20,6 +20,7 @@ description: "Undergraduate coursework of Siwon Yun"
     <td>1st Sem</td>
     <td>Summer</td>
     <td>2nd Sem</td>
+    <td>Winter</td>
     <td class="border-left-thin"></td>
   </tr>
   <tr>
@@ -29,6 +30,7 @@ description: "Undergraduate coursework of Siwon Yun"
     <td>24</td>
     <td>9</td>
     <td>24</td>
+    <td>5</td>
     <td class="border-left-thin">107</td>
   </tr>
 </tbody>
@@ -100,3 +102,9 @@ description: "Undergraduate coursework of Siwon Yun"
 - 컴퓨터구조<sup>Computer Architecture</sup>
 - 컴퓨터그래픽스<sup>Computer Graphics</sup>
 - 게임프로그래밍<sup>Game Programming</sup>
+
+### Winter
+> 5 credits
+
+- 예술과친구하기<sup>Being A Friend With Art</sup>
+- 대중매체속바이오테크놀로지<sup>Biotechnology in mass media</sup>
