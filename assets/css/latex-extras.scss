@@ -125,15 +125,12 @@
     font-weight: bold;
   }
 
-  /* allow scroll on the x-axis */
   .scroll-wrapper {
-    overflow-x: auto;
+    margin-bottom: 16px;
   }
 
-  /* if a table is wrapped in a scroll wrapper,
-    the table cells shouldn't wrap */
-  .scroll-wrapper > table td {
-    white-space: nowrap;
+  .scroll-wrapper > table {
+    margin-bottom: 0;
   }
 
   /* Table custom borders */
@@ -372,6 +369,9 @@
   }
 
   @media (max-width: 1150px) {
+    .scroll-wrapper {
+      overflow-x: auto;
+    }
     label.sidenote-toggle:not(.sidenote-number) {
       display: inline;
     }

@@ -1,6 +1,6 @@
 {%- assign figure = '<!--sn--><figure class="sn sidenote">' -%}
 {%- assign span = '<!--sn--><span class="sn sidenote">' -%}
-{%- assign parts = content | replace: '<figure class="sn"><img ', '<figure class="sn"><img loading="lazy" ' | replace: '<figure class="sn">', figure | replace: '<span class="sn">', span | split: '<!--sn-->' -%}
+{%- assign parts = content | replace: '<figure class="sn"><img ', '<figure class="sn"><img loading="lazy" ' | replace: '<figure class="sn">', figure | replace: '<span class="sn">', span | replace: '<table', '<div class="scroll-wrapper"><table' | replace: '</table>', '</table></div>' | split: '<!--sn-->' -%}
 {%- for part in parts -%}
 {%- unless forloop.first -%}
 <label class="sidenote-toggle sidenote-number" for="sn-{{ forloop.index0 }}"></label><input class="sidenote-toggle" type="checkbox" id="sn-{{ forloop.index0 }}">
