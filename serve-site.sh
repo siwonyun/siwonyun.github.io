@@ -1,9 +1,9 @@
 #!/bin/bash
 cd "$(dirname "$0")"
 
-RUBY_BIN="$(brew --prefix ruby)/bin"
+RUBY_BIN="$(brew --prefix ruby@3.4)/bin"
 if [ ! -x "$RUBY_BIN/bundle" ]; then
-  echo "Homebrew ruby not found. Run: brew install ruby"
+  echo "Homebrew ruby not found. Run: brew install ruby@3.4"
   exit 1
 fi
 export PATH="$RUBY_BIN:$PATH"
