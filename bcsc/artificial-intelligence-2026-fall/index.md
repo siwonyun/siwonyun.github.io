@@ -132,8 +132,8 @@ nav:
 
 <figure>
   <div style="display: flex; justify-content: center; gap: 20px;">
-    <img src="./image/logic-computer.png" alt="logic" width="45%">
-    <img src="./image/optoelectronic-computer.png" alt="optoelectronic" width="45%">
+    <img src="./image/logic-computer.png" alt="logic" width="1243" height="780" style="width: 45%">
+    <img src="./image/optoelectronic-computer.png" alt="optoelectronic" width="1458" height="1063" style="width: 45%">
   </div>
   <figcaption>hardware</figcaption>
 </figure>
@@ -250,12 +250,12 @@ output: loss $$L\in\mathbb{R}$$ ← scalar
 다음을 풀어봅시다: ⚠️ memory가 필요하다는 것의 의미를 고찰하며…
 
 <figure>
-  <img src="./image/comp-graph.png" alt="Problem 1">
+  <img src="./image/comp-graph.png" alt="Problem 1" width="1373" height="833">
   <figcaption>Problem 1</figcaption>
 </figure>
 
 <figure>
-  <img src="./image/beautiful-ai.png" alt="beautiful ai">
+  <img src="./image/beautiful-ai.png" alt="beautiful ai" width="1504" height="756">
   <figcaption>박치기 공룡과 ai</figcaption>
 </figure>
 

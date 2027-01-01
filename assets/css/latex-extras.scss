@@ -300,8 +300,8 @@
     font-size: 0.8rem;
     float: right;
     clear: right;
-    width: 18vw;
-    margin-right: -20vw;
+    width: var(--sidenote-width);
+    margin-right: calc(-2vw - var(--sidenote-width));
     margin-bottom: 1em;
     text-indent: 0;
     /* Right sidenotes explicitly aligned to left for wide screens */
@@ -310,7 +310,7 @@
 
   .sidenote.left {
     float: left;
-    margin-left: -20vw;
+    margin-left: calc(-2vw - var(--sidenote-width));
     margin-bottom: 1em;
     text-indent: 0;
     /* Left sidenotes explicitly aligned to right for wide screens */
@@ -371,7 +371,7 @@
     display: none;
   }
 
-  @media (max-width: 1050px) {
+  @media (max-width: 1150px) {
     label.sidenote-toggle:not(.sidenote-number) {
       display: inline;
     }
@@ -414,7 +414,14 @@
   }
 }
 
+@property --sidenote-width {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 0px;
+}
+
 .latex-page.latex-page {
+  --sidenote-width: min(18vw, 48vw - 40ch);
   max-width: 80ch;
   line-height: 1.8;
   word-break: keep-all;

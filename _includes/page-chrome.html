@@ -25,7 +25,7 @@
 {%- endif -%}
 {%- if nav.size > 0 %}
 <nav class="page-nav" aria-label="Site">
-  <div class="page-nav-inner">
+  <div class="page-nav-inner" data-nosnippet>
     <a class="page-nav-brand" href="{{ '/' | relative_url }}">{{ page.nav_title | default: site.title }}</a>
     <ul class="page-nav-links">
       {%- for item in nav %}
@@ -44,7 +44,7 @@
 </nav>
 {%- endif %}
 
-<div class="page-menu" data-page-menu>
+<div class="page-menu" data-page-menu data-nosnippet>
   <button type="button" class="page-menu-button" data-page-menu-button
           aria-haspopup="true" aria-expanded="false" aria-label="Page options">
     <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">

@@ -16,7 +16,7 @@ nav: main
 
 <div align="center">
     <figure>
-        <img src="./image/goorm.webp" alt="goorm" width="240">
+        <img src="./image/goorm.webp" alt="goorm" width="240" height="222">
         <figcaption>my cat, Goorm</figcaption>
     </figure>
 </div>
@@ -38,7 +38,7 @@ nav: main
 
 ## Selected Honors & Awards
 
-- [Regeneron International Science and Engineering Fair (ISEF)](https://www.societyforscience.org/isef/) 2024{::nomarkdown}<figure class="sn"><img src="./image/isef.webp" alt="isef"><figcaption>ISEF</figcaption></figure>{:/} [[photos](/photos/#isef)]
+- [Regeneron International Science and Engineering Fair (ISEF)](https://www.societyforscience.org/isef/) 2024{::nomarkdown}<figure class="sn"><img src="./image/isef.webp" alt="isef" width="886" height="886"><figcaption>ISEF</figcaption></figure>{:/} [[photos](/photos/#isef)]
     - Los Angeles, CA
     - Finalist, Society for Science [May 2024]
 - BCSC 7th IDEA HACKATHON 2026
@@ -65,7 +65,7 @@ nav: main
     - Quantum Information Research Support Center [11–16 Jan 2025]
 - [Counterspell: Seoul](https://counterspell-seoul.vercel.app) [[photos](/photos/#counterspell)]
     - Co-organizer, Hack Club [23–24 Nov 2024]
-- [CANSAT COMPETITION KOREA](https://cansat.kaist.ac.kr) 2023{::nomarkdown}<figure class="sn"><img src="./image/cansat.webp" alt="cansat"><figcaption>cansat</figcaption></figure>{:/} [[photos](/photos/#cansat)]
+- [CANSAT COMPETITION KOREA](https://cansat.kaist.ac.kr) 2023{::nomarkdown}<figure class="sn"><img src="./image/cansat.webp" alt="cansat" width="1410" height="1410"><figcaption>cansat</figcaption></figure>{:/} [[photos](/photos/#cansat)]
     - First-round qualifier
 - KAIST Creative and Global Leader Program (창의적 글로벌 리더 프로그램) 2023 Summer [[photos](/photos/#cgl)]
 - Korean Scholars Conference for Youth (KSCY) 2023 [[photos](/photos/#kscy)]

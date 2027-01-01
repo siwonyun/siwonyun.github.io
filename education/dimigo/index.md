@@ -12,13 +12,13 @@ nav: education
 - Dept. of Web Programming
 
 <figure>
-  <img src="./image/dimigo.webp" alt="dimigo">
+  <img src="./image/dimigo.webp" alt="dimigo" width="1548" height="774">
   <figcaption>Dimigo</figcaption>
 </figure>
 
 ## 디미고 IT역량 UP 프로그램
 
-- 🏆 GrandMaster — 2nd of 189 [2024]{::nomarkdown}<figure class="sn"><img src="./image/dimigo-grandmaster.webp" alt="dimigo-grandmaster"><figcaption>grand master badge</figcaption></figure>{:/}
+- 🏆 GrandMaster — 2nd of 189 [2024]{::nomarkdown}<figure class="sn"><img src="./image/dimigo-grandmaster.webp" alt="dimigo-grandmaster" width="1214" height="1169"><figcaption>grand master badge</figcaption></figure>{:/}
 
 ## Coursework
 

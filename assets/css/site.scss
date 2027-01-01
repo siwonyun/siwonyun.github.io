@@ -132,6 +132,12 @@ body {
   filter: var(--proof-symbol-filter);
 }
 
+@media (min-width: 768px) {
+  .markdown-body .anchorjs-link {
+    position: absolute;
+  }
+}
+
 /* LaTeX marker order: itemize •, –, ∗ / enumerate 1., a., i.
    The plain keyword stays as a fallback for engines without string markers. */
 .latex-extras.latex-extras {
