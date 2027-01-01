@@ -1,9 +1,12 @@
 #!/bin/bash
 cd "$(dirname "$0")"
 
-RUBY_BIN="$(brew --prefix ruby@3.4)/bin"
+# GitHub Pages builds with Ruby 3.3, and its gems refuse Ruby 4. Raise this when
+# Pages does.
+RUBY=ruby@3.4
+RUBY_BIN="$(brew --prefix "$RUBY")/bin"
 if [ ! -x "$RUBY_BIN/bundle" ]; then
-  echo "Homebrew ruby not found. Run: brew install ruby@3.4"
+  echo "Homebrew $RUBY not found. Run: brew install $RUBY"
   exit 1
 fi
 export PATH="$RUBY_BIN:$PATH"
